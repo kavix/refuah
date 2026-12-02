@@ -153,6 +153,14 @@ procurement-agent-zero-trust/
 
 ---
 
+### Phase 7: Cloud & Kubernetes Deployment (K8s / Helm + CI/CD)
+#### [NEW] `refuah/k8s/` & `.github/workflows/ci.yml`
+- Add `Dockerfile`s for `coordinator-agent`, `vendor-agent`, and `mcp-inventory`.
+- Add Kubernetes manifests (Deployments, Services, Ingress/Gateway API) for `Agent Router`, `agentgateway`, `ThunderID`, `Jaeger/OTel`, and the Refuah agents/MCP server.
+- Add GitHub Actions CI/CD workflow to run `pytest tests/test_security.py` and build container images on every PR.
+
+---
+
 ## Verification Plan
 
 ### Automated Tests
